@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DEMO — Lookalike Copy Test Page</title>
+  <style>
+    * { box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; }
+    body { margin: 0; background: #f2f5f9; color: #1a2433; }
+    .demo-ribbon {
+      background: #9a3412; color: #fff; text-align: center;
+      padding: 8px 16px; font-weight: 700; font-size: 14px; letter-spacing: 0.4px;
+    }
+    .topbar {
+      background: #0f3d5e; color: #fff; padding: 20px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand h1 { margin: 0; font-size: 26px; font-weight: 700; }
+    .brand span { font-size: 12px; background: #fb923c; color: #1a2433; padding: 2px 8px; border-radius: 4px; font-weight: 700; }
+    .container {
+      max-width: 1120px; margin: 72px auto 44px; padding: 0 24px;
+      display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: start;
+    }
+    .info-panel h2 { color: #0f3d5e; font-size: 30px; margin-top: 0; }
+    .info-panel ul { padding-left: 20px; line-height: 1.8; color: #334155; }
+    .card {
+      background: #fff; border-radius: 10px; padding: 32px;
+      box-shadow: 0 8px 24px rgba(15, 61, 94, 0.12); border-top: 5px solid #0f3d5e;
+    }
+    .card h3 { margin: 0 0 20px; color: #0f3d5e; font-size: 22px; }
+    label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; color: #334155; }
+    input[type="text"] {
+      width: 100%; padding: 12px; margin-bottom: 18px;
+      border: 1px solid #cbd5e1; border-radius: 6px; font-size: 15px; background: #f8fafc;
+    }
+    button {
+      width: 100%; padding: 13px; background: #0f3d5e; color: #fff;
+      border: none; border-radius: 6px; font-size: 16px; font-weight: 700; cursor: pointer;
+    }
+    .note { margin-top: 14px; font-size: 12px; color: #64748b; line-height: 1.5; }
+    footer {
+      max-width: 1120px; margin: 28px auto; padding: 16px 24px;
+      color: #64748b; font-size: 12px; border-top: 1px solid #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-ribbon">DEMO COPY TEST PAGE — FICTIONAL BANK — DO NOT ENTER REAL DATA — SENDS NO DATA</div>
+  <header class="topbar">
+    <div class="brand">
+      <svg width="48" height="48" viewBox="0 0 48 48" aria-label="DEMO Veridian Emblem">
+        <rect x="2" y="2" width="44" height="44" rx="10" fill="#1e88a8" stroke="#facc15" stroke-width="3"/>
+        <polygon points="24,9 37,20 24,39 11,20" fill="#ffffff"/>
+        <circle cx="24" cy="22" r="5" fill="#0f3d5e"/>
+      </svg>
+      <div>
+        <h1>Veridian Civic Bank <span>DEMO COPY</span></h1>
+        <small>Simulated Moved-Form Copy (Localhost Only)</small>
+      </div>
+    </div>
+    <div>Localhost Only (127.0.0.1)</div>
+  </header>
+
+  <main class="container">
+    <section class="info-panel">
+      <h2>DEMO Online Access</h2>
+      <p>This second localhost page simulates a copied login page with a shifted form for URL-scan testing.</p>
+      <ul>
+        <li>Zero form submission or network requests.</li>
+        <li>Inputs are disabled and read-only.</li>
+        <li>Exists strictly for defensive hackathon demos.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h3>Sign In (DEMO Only)</h3>
+      <form onsubmit="return false;" autocomplete="off">
+        <label for="demo-user">Demo ID (disabled for safety)</label>
+        <input id="demo-user" type="text" value="DEMO-ONLY-DISABLED" readonly disabled />
+        <label for="demo-code">Demo Passcode (disabled for safety)</label>
+        <input id="demo-code" type="text" value="NO-DATA-SENT" readonly disabled />
+        <button type="button">DEMO SIGN IN (No Action)</button>
+        <p class="note">DEMO: Inputs are disabled and this button sends zero network requests.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>DEMO Veridian Civic Bank copy test page — fictional localhost fixture only.</footer>
+</body>
+</html>

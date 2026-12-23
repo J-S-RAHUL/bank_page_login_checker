@@ -1,0 +1,17 @@
+{
+  "sbi": [
+    "put-sbi-domain-here"
+  ],
+  "hdfc": [
+    "put-hdfc-domain-here"
+  ],
+  "icici": [
+    "put-icici-domain-here"
+  ],
+  "state-bank-of-india": [
+    "sbi.bank.in"
+  ],
+  "icici-bank": [
+    "www.icici.bank.in"
+  ]
+}

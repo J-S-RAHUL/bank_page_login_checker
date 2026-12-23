@@ -1,0 +1,39 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Local SQLite database, evidence images & user-saved bank screenshots
+data/
+refs/*.png
+refs/*.jpg
+refs/*.jpeg
+refs/logos/*.png
+refs/logos/*.jpg
+refs/logos/*.jpeg
+!refs/.gitkeep
+!refs/logos/.gitkeep
+
+# Generated evaluation fixtures & local CSV outputs
+eval_data/
+eval_results/
+
+# Secrets & local env overrides
+.env
+.env.*
+*.log
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

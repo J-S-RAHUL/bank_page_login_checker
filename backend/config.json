@@ -1,0 +1,32 @@
+{
+  "image_width": 1000,
+  "orb_features": 2000,
+  "min_keypoints": 10,
+  "min_matches": 10,
+  "ransac_reproj_threshold": 5.0,
+  "phash_max_distance": 32,
+  "match_threshold": 55,
+  "evidence_max_matches": 80,
+  "max_upload_bytes": 5242880,
+  "weights": {
+    "details": 0.5,
+    "colour": 0.15,
+    "layout": 0.15,
+    "logo": 0.2
+  },
+  "color_hist_bins": [18, 4, 4],
+  "logo": {
+    "scale_min": 0.25,
+    "scale_max": 1.6,
+    "scale_steps": 14,
+    "min_match_score": 0.62,
+    "orb_features": 500,
+    "min_orb_inliers": 6
+  },
+  "capture": {
+    "timeout_ms": 20000,
+    "viewport_width": 1280,
+    "viewport_height": 800,
+    "allow_demo_localhost": false
+  }
+}
